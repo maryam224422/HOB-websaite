@@ -1,0 +1,260 @@
+.hed {
+  margin: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hedbut {
+  background: linear-gradient(135deg, #969434, #982ead);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: 900;
+  font-size: 17px;
+  border: none;
+}
+
+.conc {
+  margin: 10px;
+}
+
+.formp {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  max-width: 700px;
+  gap: 20px;
+}
+
+.inputc {
+  padding: 15px 20px;
+  width: 100%;
+  border: #ffffff 1px solid;
+  border-radius: 0;
+}
+
+.textac {
+  border: #ffffff 1px solid;
+  padding: 15px 20px;
+  width: 100%;
+  background-color: #ffffff00;
+  height: 100px;
+  border-radius: 0;
+  color: #fff;
+}
+
+.ere {
+  /* height: 160px; */
+  margin-bottom: 60px;
+}
+
+.spaces {
+  margin-bottom: 10px;
+  gap: 10px;
+  display: flex;
+  width: 100%;
+  overflow: scroll;
+}
+.spacesc {
+  gap: 10px;
+  display: flex;
+}
+
+.tagg {
+  border: #302f10 1px solid;
+  padding: 5px 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.canbut {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 15px;
+  height: 15px;
+  border-radius: 15px;
+  border: rgb(88, 0, 0) solid 1px;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+.kk {
+  border: dotted #fff 1px;
+  padding: 15px;
+}
+
+.blog-grid {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.mkml {
+  cursor: pointer;
+  padding: 10px;
+  border: 1px solid rgb(49, 49, 49);
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+/* Medium screens */
+@media (min-width: 600px) {
+  /* .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  } */
+}
+
+/* Large screens */
+@media (max-width: 900px) {
+  /* .blog-grid {
+    grid-template-columns: repeat(3, 1fr);
+  } */
+  .mkml {
+    flex-direction: column;
+  }
+}
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.3s ease;
+  background: #000000;
+  max-width: 400px;
+  min-width: 200px;
+  width: 100%;
+  /* height: 400px; */
+}
+
+.blog-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.blog-imagee {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.blog-contentt {
+  padding: 16px;
+}
+
+.blog-numberr {
+  font-size: 0.8rem;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.blog-titlee {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.blog-descriptionn {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.blog-tagss {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.blog-tagg {
+  background-color: #000000;
+  padding: 4px 10px;
+  border-radius: 1px;
+  font-size: 0.75rem;
+  border: solid 1px #fff;
+}
+
+.blog-footer {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* Tag Scrollbar Styling */
+.spaces::-webkit-scrollbar {
+  height: 6px;
+}
+
+.spaces::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.spaces::-webkit-scrollbar-thumb {
+  background: #00d4ff;
+  border-radius: 50px;
+}
+
+.spaces::-webkit-scrollbar-thumb:hover {
+  background: #00aacc;
+}
+
+/* Firefox support */
+.spaces {
+  scrollbar-width: thin;
+  scrollbar-color: #00d4ff transparent;
+}
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 24px;
+  margin-left: 10px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 34px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #4caf50;
+}
+
+input:checked + .slider:before {
+  transform: translateX(22px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
